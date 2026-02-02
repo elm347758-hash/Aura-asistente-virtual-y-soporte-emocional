@@ -1,0 +1,7 @@
+{
+  "name": "Aura: Compañera de Vida Neón",
+  "description": "Soporte emocional vibrante con IA en tiempo real. Aura es tu latido, tu calma y tu sabiduría en un mundo neón.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
